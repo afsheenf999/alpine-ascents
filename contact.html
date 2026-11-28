@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#173d32">
+    <meta name="description"
+        content="Plan your alpine adventure. Tell Alpine Ascent about your dream route, pace and experience and our team will help shape it.">
+    <title>Plan Your Trip — Alpine Ascent</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="container nav">
+            <a class="brand" href="index.html" aria-label="Alpine Ascent home"><svg class="brand-mark" viewBox="0 0 40 34" fill="none"
+                    aria-hidden="true">
+                    <path d="M2 30 15 7l7 12 5-8 11 19H2Z" stroke="currentColor" stroke-width="2"></path>
+                    <path d="m10 30 12-18 12 18M15 7l4 7-4-2-4 2" stroke="currentColor" stroke-width="1.5"></path>
+                </svg> ALPINE ASCENTS</a>
+            <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+            <nav class="nav-links" aria-label="Main navigation"><a href="about.html">Our
+                    Story</a><a href="adventures.html">Adventures</a><a href="destinations.html">Destinations</a><a href="why-alpine.html">Why
+                    Alpine</a><a href="gallery.html">Gallery</a><a class="nav-cta" href="contact.html">Plan
+                    Your Trip ↗</a></nav>
+        </div>
+    </header>
+    <main>
+        <section class="page-hero"
+            style="background-image:url('https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=2000&q=80')">
+            <div class="container">
+                <div class="eyebrow">Your next chapter starts here</div>
+                <h1>Let's get you<br><em>out there.</em></h1>
+                <p>Tell us what you're dreaming of. Our team will help shape the right route, pace and experience for
+                    your next mountain escape.</p>
+            </div>
+        </section>
+        <section class="section contact" id="contact">
+            <div class="container contact-grid">
+                <div class="contact-copy reveal">
+                    <div class="eyebrow">Get in touch</div>
+                    <h2>Every journey starts with a conversation.</h2>
+                    <p>Share a few details about your plans and we will come back to you with ideas.</p>
+                    <div class="contact-detail"><span>Write to us</span>hello@alpineascent.example</div>
+                    <div class="contact-detail"><span>Based in</span>Chamonix · French Alps</div>
+                    <div class="contact-detail"><span>Good to know</span>Every great journey starts with a conversation.
+                    </div>
+                </div>
+                <form class="booking-form reveal" id="booking-form">
+                    <h3 class="form-title">Plan your adventure</h3>
+                    <div class="form-grid">
+                        <div class="field"><label for="name">Full name *</label><input id="name" name="name"
+                                autocomplete="name" required="" placeholder="Your name"></div>
+                        <div class="field"><label for="email">Email address *</label><input id="email" name="email"
+                                type="email" autocomplete="email" required="" placeholder="you@example.com"></div>
+                        <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone"
+                                type="tel" autocomplete="tel" placeholder="+41 ..."></div>
+                        <div class="field"><label for="destination">Preferred destination *</label><select
+                                id="destination" name="destination" required="">
+                                <option value="">Choose a destination</option>
+                                <option>Swiss Alps</option>
+                                <option>French Alps</option>
+                                <option>Italian Dolomites</option>
+                                <option>Mont Blanc</option>
+                                <option>Matterhorn</option>
+                                <option>Austrian Alps</option>
+                                <option>Not sure yet</option>
+                            </select></div>
+                        <div class="field"><label for="adventure">Adventure type *</label><select id="adventure"
+                                name="adventure" required="">
+                                <option value="">Choose an experience</option>
+                                <option>Alpine trekking</option>
+                                <option>Mountain climbing</option>
+                                <option>Hiking</option>
+                                <option>Glacier exploration</option>
+                                <option>Camping</option>
+                                <option>Guided expedition</option>
+                            </select></div>
+                        <div class="field"><label for="participants">Participants *</label><select id="participants"
+                                name="participants" required="">
+                                <option value="">Group size</option>
+                                <option>1</option>
+                                <option>2</option>
+                                <option>3–4</option>
+                                <option>5–8</option>
+                                <option>9+</option>
+                            </select></div>
+                        <div class="field"><label for="date">Preferred travel date</label><input id="date" name="date"
+                                type="date" min="2026-11-24"></div>
+                        <div class="field full"><label for="message">Tell us a little more</label><textarea id="message"
+                                name="message" placeholder="Your experience level, goals, questions..."></textarea>
+                        </div>
+                    </div><button class="btn" type="submit">Send adventure enquiry <span class="arrow">↗</span></button>
+                    <p class="form-message" id="form-message" role="status" aria-live="polite">* Required fields. This
+                        demo form validates your details; connect a booking service to receive enquiries.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand"><a class="brand" href="index.html"
+                        style="color:white"><svg class="brand-mark" viewBox="0 0 40 34" fill="none" aria-hidden="true">
+                            <path d="M2 30 15 7l7 12 5-8 11 19H2Z" stroke="currentColor" stroke-width="2"></path>
+                            <path d="m10 30 12-18 12 18" stroke="currentColor" stroke-width="1.5"></path>
+                        </svg> ALPINE ASCENTS</a>
+                    <p>Thoughtful mountain adventures for people who feel most alive a little closer to the sky.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Explore</h4><a href="about.html">Our
+                        story</a><a href="adventures.html">Adventures</a><a href="destinations.html">Destinations</a><a href="gallery.html">Gallery</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Experiences</h4><a href="adventures.html#trekking">Alpine
+                        trekking</a><a href="adventures.html#climbing">Mountain
+                        climbing</a><a href="adventures.html#glaciers">Glacier
+                        exploration</a><a href="adventures.html#expeditions">Guided
+                        expeditions</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Stay connected</h4><a href="mailto:hello@alpineascent.example">Email us</a><a href="contact.html">Plan
+                        a trip</a>
+                    <div class="newsletter"><input type="email" aria-label="Email for newsletter"
+                            placeholder="Your email address"><button type="button" aria-label="Subscribe">↗</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom"><span>© <span id="year">2026</span> Alpine Ascent. All rights
+                    reserved.</span><span>Leave only footprints. Take only memories.</span></div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
